@@ -66,7 +66,7 @@ I'm **Michael Njanjo (Fatush)** — a software engineer building at the intersec
 | Role | Name |
 |---|---|
 | Director / Founder | Michael Njanjo (Fatush) |
-| Co-Founder | Stella Mwaniki |
+| CMO | Stella Mwaniki |
 | Offensive Security Engineer | Alex Waweru |
 | Gray Hat Researcher | Zara Odhiambo |
 
