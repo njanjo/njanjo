@@ -19,7 +19,7 @@ I'm **Michael Njanjo (Fatush)** — a software engineer building at the intersec
 - 🛡️ Red teaming and offensive security research on the side
 - 🤖 Deep into AI-powered tooling — agents, MCP servers, and LLM-driven workflows
 - 🌍 Leading a distributed team across web dev, security, and design at **VON Tri Technologies**
-- 📚 Diploma in ICT, Michuki National Polytechnic
+- 
 
 ---
 
